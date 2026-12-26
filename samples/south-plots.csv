@@ -1,0 +1,6 @@
+plot;no;tree species;date;dbh;height;status
+S-01;1;teak;03/02/2026;5,2;4,4;alive
+S-01;2;teak;03/02/2026;;;dead
+;3;teak;03/02/2026;4,8;4,1;alive
+S-01;4;teak;03/02/2026;4,8;tall;alive
+S-01;5;teak;03/02/2026;4,6;3,9;sleeping

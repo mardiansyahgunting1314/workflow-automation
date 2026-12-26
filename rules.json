@@ -1,0 +1,12 @@
+{
+  "key": ["plot_id", "tree_no"],
+  "columns": {
+    "plot_id": { "type": "text", "required": true, "aliases": ["plot", "plot id"], "case": "upper" },
+    "tree_no": { "type": "number", "required": true, "aliases": ["tree", "no"], "min": 1, "whole": true },
+    "species": { "type": "text", "required": true, "aliases": ["tree species"], "case": "title" },
+    "planted_on": { "type": "date", "required": true, "aliases": ["planting date", "date"], "formats": ["%Y-%m-%d", "%d/%m/%Y", "%d %b %Y"] },
+    "dbh_cm": { "type": "number", "aliases": ["dbh", "dbh (cm)"], "min": 0, "max": 300 },
+    "height_m": { "type": "number", "aliases": ["height", "height (m)"], "min": 0, "max": 100 },
+    "status": { "type": "text", "required": true, "case": "lower", "allowed": ["alive", "dead", "missing"] }
+  }
+}
